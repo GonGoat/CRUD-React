@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 30px 15px; background: #f1f3f5; font-family: Arial, sans-serif; color: #222; }
+.caixa { max-width: 650px; margin: auto; padding: 25px; background: white; border-radius: 8px; }
+h1 { margin-top: 0; }
+form { display: flex; gap: 8px; }
+input { flex: 1; min-width: 0; padding: 11px; border: 1px solid #ccc; border-radius: 5px; }
+button { padding: 10px 13px; border: 0; border-radius: 5px; background: #2864c7; color: white; cursor: pointer; }
+ul { list-style: none; padding: 0; margin-top: 20px; }
+li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #ddd; }
+.acoes { display: flex; gap: 6px; }
+.editar { background: #c58a18; }
+.excluir { background: #bd3434; }
+.vazio { margin-top: 20px; color: #777; }
+@media (max-width: 480px) { li { align-items: flex-start; flex-direction: column; } }
